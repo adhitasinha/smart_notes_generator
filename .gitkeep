@@ -1,0 +1,13 @@
+# Create .gitkeep files to maintain directory structure
+# Run these commands in your project directory
+
+# Create .gitkeep files for empty directories
+echo "# This file keeps the directory in Git" > data/input/.gitkeep
+echo "# This file keeps the directory in Git" > data/temp/.gitkeep  
+echo "# This file keeps the directory in Git" > data/output/.gitkeep
+
+# Alternative if the above doesn't work on Windows:
+# Create the files manually or use:
+type nul > data\input\.gitkeep
+type nul > data\temp\.gitkeep
+type nul > data\output\.gitkeep
