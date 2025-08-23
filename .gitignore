@@ -96,3 +96,11 @@ logs/
 # Test files
 test_*.py
 temp_*
+
+# Ignore environment variables files
+.env
+.env.*
+
+# Ignore specific IDE files (optional but good practice)
+.vscode/
+.idea/
